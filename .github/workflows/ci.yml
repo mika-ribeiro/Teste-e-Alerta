@@ -35,6 +35,6 @@ jobs:
         password: ${{ secrets.EMAIL_PASS }}
         subject: "🚨 Falha nos testes do repositório!"
         body: "Um ou mais testes falharam no workflow GitHub Actions."
-        to: seu_email@exemplo.com
+        to: mickellyribeiro@hotmail.com
         from: GitHub Actions
 
